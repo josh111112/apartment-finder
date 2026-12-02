@@ -6,6 +6,7 @@ import {
   formatPropertyType,
   historicalData,
 } from "../data/listings.js";
+import { SearchIcon, SlidersIcon } from "./Icons.js";
 
 const MONTHS = [
   { key: "all", short: "All Jan–Jul", label: "All Jan–Jul" },
@@ -18,11 +19,73 @@ const MONTHS = [
   { key: "07", short: "Jul", label: "July" },
 ] as const;
 
+const PROPERTY_TYPES = [
+  { key: "all", label: "All" },
+  { key: "house", label: "House" },
+  { key: "condo", label: "Condo" },
+  { key: "duplex", label: "Duplex" },
+  { key: "townhome", label: "Townhome" },
+] as const;
+
+const BED_OPTIONS = [
+  { key: "any", label: "Any beds" },
+  { key: "1", label: "1 BR" },
+  { key: "2", label: "2 BR" },
+  { key: "3", label: "3 BR" },
+  { key: "4+", label: "4+ BR" },
+] as const;
+
+const AREA_OPTIONS = [
+  { key: "all", label: "Both sides of river" },
+  { key: "west", label: "Westside (49504)" },
+  { key: "east", label: "Eastside (49503 & 49506)" },
+  { key: "49503", label: "49503 — Heritage Hill / Downtown" },
+  { key: "49506", label: "49506 — East Hills / Eastown" },
+] as const;
+
+const BUDGET_OPTIONS = [
+  { key: "any", label: "Any budget" },
+  { key: "1500", label: "Up to $1,500" },
+  { key: "1800", label: "Up to $1,800" },
+  { key: "2000", label: "Up to $2,000" },
+  { key: "2400", label: "Up to $2,400" },
+  { key: "2800", label: "Up to $2,800" },
+  { key: "3200", label: "Up to $3,200" },
+] as const;
+
+const BATH_OPTIONS = [
+  { key: "any", label: "Any baths" },
+  { key: "1", label: "1+ ba" },
+  { key: "1.5", label: "1.5+ ba" },
+  { key: "2", label: "2+ ba" },
+] as const;
+
+const SQFT_OPTIONS = [
+  { key: "any", label: "Any size" },
+  { key: "800", label: "800+ sqft" },
+  { key: "1000", label: "1,000+ sqft" },
+  { key: "1400", label: "1,400+ sqft" },
+  { key: "1800", label: "1,800+ sqft" },
+] as const;
+
+const SORT_OPTIONS = [
+  { key: "date-desc", label: "Listed: Newest" },
+  { key: "date-asc", label: "Listed: Oldest" },
+  { key: "price-asc", label: "Price: Low to High" },
+  { key: "price-desc", label: "Price: High to Low" },
+  { key: "dom-asc", label: "Fastest Rented (DOM)" },
+  { key: "sqft-desc", label: "Size: Largest" },
+] as const;
+
 type MonthKey = (typeof MONTHS)[number]["key"];
 type YearFilter = "all" | number;
-type SideFilter = "all" | "west" | "east";
-type TypeFilter = "all" | "duplex" | "townhome" | "house" | "condo";
-type BedFilter = "any" | "1" | "2" | "3" | "4+";
+type AreaFilter = (typeof AREA_OPTIONS)[number]["key"];
+type TypeFilter = (typeof PROPERTY_TYPES)[number]["key"];
+type BedFilter = (typeof BED_OPTIONS)[number]["key"];
+type BudgetFilter = (typeof BUDGET_OPTIONS)[number]["key"];
+type BathFilter = (typeof BATH_OPTIONS)[number]["key"];
+type SqftFilter = (typeof SQFT_OPTIONS)[number]["key"];
+type SortOption = (typeof SORT_OPTIONS)[number]["key"];
 
 function median(values: number[]): number | null {
   if (values.length === 0) return null;
@@ -40,24 +103,98 @@ export function HistoricalExplorer() {
 
   const [selectedYear, setSelectedYear] = useState<YearFilter>("all");
   const [activeMonth, setActiveMonth] = useState<MonthKey>("all");
-  const [side, setSide] = useState<SideFilter>("all");
+  const [query, setQuery] = useState("");
+  const [area, setArea] = useState<AreaFilter>("all");
   const [propType, setPropType] = useState<TypeFilter>("all");
   const [beds, setBeds] = useState<BedFilter>("any");
+  const [maxBudget, setMaxBudget] = useState<BudgetFilter>("any");
+  const [minBaths, setMinBaths] = useState<BathFilter>("any");
+  const [minSqft, setMinSqft] = useState<SqftFilter>("any");
+  const [sortBy, setSortBy] = useState<SortOption>("date-desc");
+  const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
-  // Filter by year/side/type/beds first so month tab counts reflect active filters
+  const activeAdvancedFilterCount =
+    (beds !== "any" ? 1 : 0) +
+    (area !== "all" ? 1 : 0) +
+    (maxBudget !== "any" ? 1 : 0) +
+    (minBaths !== "any" ? 1 : 0) +
+    (minSqft !== "any" ? 1 : 0);
+
+  const hasAnyFilter =
+    selectedYear !== "all" ||
+    activeMonth !== "all" ||
+    query.trim() !== "" ||
+    propType !== "all" ||
+    activeAdvancedFilterCount > 0;
+
+  const resetFilters = () => {
+    setSelectedYear("all");
+    setActiveMonth("all");
+    setQuery("");
+    setArea("all");
+    setPropType("all");
+    setBeds("any");
+    setMaxBudget("any");
+    setMinBaths("any");
+    setMinSqft("any");
+  };
+
+  // Property type counts reflect selected year so pills stay accurate per season
+  const typeCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: 0 };
+    for (const item of allHistorical) {
+      if (selectedYear !== "all" && item.listedYear !== selectedYear) continue;
+      counts.all += 1;
+      counts[item.propertyType] = (counts[item.propertyType] ?? 0) + 1;
+    }
+    return counts;
+  }, [allHistorical, selectedYear]);
+
+  // Apply all non-month filters first so month tabs & activity bars reflect active filters
   const baseFiltered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const budgetLimit = maxBudget === "any" ? null : Number(maxBudget);
+    const bathMin = minBaths === "any" ? null : Number(minBaths);
+    const sqftMin = minSqft === "any" ? null : Number(minSqft);
+
     return allHistorical.filter((item) => {
       if (selectedYear !== "all" && item.listedYear !== selectedYear) return false;
-      if (side !== "all" && item.side !== side) return false;
       if (propType !== "all" && item.propertyType !== propType) return false;
-      if (beds !== "any" && item.beds !== null) {
+      if (area === "west" && item.side !== "west") return false;
+      if (area === "east" && item.side !== "east") return false;
+      if ((area === "49503" || area === "49506") && item.zipCode !== area) {
+        return false;
+      }
+      if (beds !== "any") {
+        if (item.beds === null) return false;
         if (beds === "4+" ? item.beds < 4 : item.beds !== Number(beds)) {
           return false;
         }
       }
+      if (budgetLimit !== null && item.price > budgetLimit) return false;
+      if (bathMin !== null && (item.baths === null || item.baths < bathMin)) {
+        return false;
+      }
+      if (sqftMin !== null && (item.sqft === null || item.sqft < sqftMin)) {
+        return false;
+      }
+      if (q) {
+        const hay = `${item.streetLine} ${item.address} ${item.zipCode} ${item.propertyType} ${item.side}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
       return true;
     });
-  }, [allHistorical, selectedYear, side, propType, beds]);
+  }, [
+    allHistorical,
+    selectedYear,
+    propType,
+    area,
+    beds,
+    maxBudget,
+    minBaths,
+    minSqft,
+    query,
+  ]);
 
   const monthCounts = useMemo(() => {
     const counts: Record<string, number> = { all: baseFiltered.length };
@@ -79,11 +216,37 @@ export function HistoricalExplorer() {
   }, [monthCounts]);
 
   const visibleListings: HistoricalListing[] = useMemo(() => {
-    if (activeMonth === "all") return baseFiltered;
-    return baseFiltered.filter(
-      (item) => item.listedMonth.slice(5, 7) === activeMonth
-    );
-  }, [baseFiltered, activeMonth]);
+    const byMonth =
+      activeMonth === "all"
+        ? baseFiltered
+        : baseFiltered.filter(
+            (item) => item.listedMonth.slice(5, 7) === activeMonth
+          );
+
+    return [...byMonth].sort((a, b) => {
+      if (sortBy === "date-desc") {
+        return b.listedDate.localeCompare(a.listedDate) || a.price - b.price;
+      }
+      if (sortBy === "date-asc") {
+        return a.listedDate.localeCompare(b.listedDate) || a.price - b.price;
+      }
+      if (sortBy === "price-asc") {
+        return a.price - b.price || b.listedDate.localeCompare(a.listedDate);
+      }
+      if (sortBy === "price-desc") {
+        return b.price - a.price || b.listedDate.localeCompare(a.listedDate);
+      }
+      if (sortBy === "dom-asc") {
+        const da = a.daysOnMarket ?? Number.MAX_SAFE_INTEGER;
+        const db = b.daysOnMarket ?? Number.MAX_SAFE_INTEGER;
+        return da - db || a.price - b.price;
+      }
+      if (sortBy === "sqft-desc") {
+        return (b.sqft ?? 0) - (a.sqft ?? 0) || a.price - b.price;
+      }
+      return 0;
+    });
+  }, [baseFiltered, activeMonth, sortBy]);
 
   const summary = useMemo(() => {
     const prices = visibleListings.map((l) => l.price);
@@ -150,34 +313,57 @@ export function HistoricalExplorer() {
 
   return (
     <div className="historical-wrap">
-      {/* Year Selector + Month-by-Month Tabs */}
-      <div className="filter-group" role="group" aria-label="Historical year">
-        <span className="filter-label">Season</span>
+      {/* Season Selector + Property Type Pills + Mobile Filters Toggle */}
+      <div className="historical-top-row">
+        <div className="filter-group" role="group" aria-label="Historical season">
+          <span className="filter-label">Season</span>
+          <button
+            type="button"
+            className={`filter-pill filter-pill--compact ${
+              selectedYear === "all" ? "filter-pill--active" : ""
+            }`}
+            aria-pressed={selectedYear === "all"}
+            onClick={() => setSelectedYear("all")}
+          >
+            {years.length === 2 ? `Both (${yearsLabel})` : `All (${yearsLabel})`}
+          </button>
+          {years.map((yr) => (
+            <button
+              key={yr}
+              type="button"
+              className={`filter-pill filter-pill--compact tabular-nums ${
+                selectedYear === yr ? "filter-pill--active" : ""
+              }`}
+              aria-pressed={selectedYear === yr}
+              onClick={() => setSelectedYear(yr)}
+            >
+              {yr}
+            </button>
+          ))}
+        </div>
+
         <button
           type="button"
-          className={`filter-pill filter-pill--compact ${
-            selectedYear === "all" ? "filter-pill--active" : ""
+          className={`mobile-filters-btn ${
+            mobileFiltersOpen || activeAdvancedFilterCount > 0
+              ? "mobile-filters-btn--active"
+              : ""
           }`}
-          aria-pressed={selectedYear === "all"}
-          onClick={() => setSelectedYear("all")}
+          aria-expanded={mobileFiltersOpen}
+          aria-controls="historical-advanced-filters"
+          onClick={() => setMobileFiltersOpen((open) => !open)}
         >
-          {years.length === 2 ? `Both (${yearsLabel})` : `All (${yearsLabel})`}
+          <SlidersIcon size={15} />
+          <span>
+            Filters
+            {activeAdvancedFilterCount > 0
+              ? ` (${activeAdvancedFilterCount})`
+              : ""}
+          </span>
         </button>
-        {years.map((yr) => (
-          <button
-            key={yr}
-            type="button"
-            className={`filter-pill filter-pill--compact tabular-nums ${
-              selectedYear === yr ? "filter-pill--active" : ""
-            }`}
-            aria-pressed={selectedYear === yr}
-            onClick={() => setSelectedYear(yr)}
-          >
-            {yr}
-          </button>
-        ))}
       </div>
 
+      {/* Month-by-Month Tabs with Live Activity Bars */}
       <div
         className="month-tabs-strip"
         role="tablist"
@@ -213,44 +399,148 @@ export function HistoricalExplorer() {
         })}
       </div>
 
-      {/* Filters Row */}
-      <div className="historical-controls">
-        <select
-          aria-label="Filter historical side of river"
-          className="control-select"
-          value={side}
-          onChange={(e) => setSide(e.target.value as SideFilter)}
-        >
-          <option value="all">Both sides of river</option>
-          <option value="west">Bridge St / Westside (49504)</option>
-          <option value="east">Cherry St / Eastside (49503 &amp; 49506)</option>
-        </select>
+      {/* Property Type Filter Pills */}
+      <div
+        className="filter-group filter-group--scroll"
+        role="group"
+        aria-label="Historical property type"
+      >
+        <span className="filter-label">Type</span>
+        {PROPERTY_TYPES.map((t) => (
+          <button
+            key={t.key}
+            type="button"
+            className={`filter-pill ${
+              propType === t.key ? "filter-pill--active" : ""
+            }`}
+            aria-pressed={propType === t.key}
+            onClick={() => setPropType(t.key)}
+          >
+            {t.label}
+            <span className="pill-count tabular-nums">
+              {typeCounts[t.key] ?? 0}
+            </span>
+          </button>
+        ))}
+      </div>
 
-        <select
-          aria-label="Filter historical property type"
-          className="control-select"
-          value={propType}
-          onChange={(e) => setPropType(e.target.value as TypeFilter)}
-        >
-          <option value="all">All non-complex types</option>
-          <option value="duplex">Duplex / Multi-Family</option>
-          <option value="townhome">Townhome</option>
-          <option value="house">House</option>
-          <option value="condo">Condo</option>
-        </select>
+      {/* Search Input */}
+      <div className="search-row-mobile">
+        <label className="search-field">
+          <span className="sr-only">Search street address or ZIP code</span>
+          <SearchIcon size={15} />
+          <input
+            id="historical-search"
+            name="historical-search"
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search street, Cherry St, Bridge St, 49504..."
+          />
+        </label>
+      </div>
 
-        <select
-          aria-label="Filter historical bedrooms"
-          className="control-select"
-          value={beds}
-          onChange={(e) => setBeds(e.target.value as BedFilter)}
-        >
-          <option value="any">Any bedrooms</option>
-          <option value="1">1 BR</option>
-          <option value="2">2 BR</option>
-          <option value="3">3 BR</option>
-          <option value="4+">4+ BR</option>
-        </select>
+      {/* Advanced Filters (collapsible on mobile, always visible on desktop) */}
+      <div
+        id="historical-advanced-filters"
+        className={`advanced-filters ${
+          mobileFiltersOpen ? "advanced-filters--open" : ""
+        }`}
+      >
+        <div className="controls-row">
+          <div className="filter-group" role="group" aria-label="Historical bedrooms">
+            {BED_OPTIONS.map((option) => (
+              <button
+                key={option.key}
+                type="button"
+                className={`filter-pill filter-pill--compact ${
+                  beds === option.key ? "filter-pill--active" : ""
+                }`}
+                aria-pressed={beds === option.key}
+                onClick={() => setBeds(option.key)}
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
+
+          <div className="select-group">
+            <select
+              aria-label="Filter historical area or ZIP"
+              className="control-select"
+              value={area}
+              onChange={(e) => setArea(e.target.value as AreaFilter)}
+            >
+              {AREA_OPTIONS.map((a) => (
+                <option key={a.key} value={a.key}>
+                  {a.label}
+                </option>
+              ))}
+            </select>
+
+            <select
+              aria-label="Filter historical max rent"
+              className="control-select"
+              value={maxBudget}
+              onChange={(e) => setMaxBudget(e.target.value as BudgetFilter)}
+            >
+              {BUDGET_OPTIONS.map((b) => (
+                <option key={b.key} value={b.key}>
+                  {b.label}
+                </option>
+              ))}
+            </select>
+
+            <select
+              aria-label="Filter historical minimum bathrooms"
+              className="control-select"
+              value={minBaths}
+              onChange={(e) => setMinBaths(e.target.value as BathFilter)}
+            >
+              {BATH_OPTIONS.map((b) => (
+                <option key={b.key} value={b.key}>
+                  {b.label}
+                </option>
+              ))}
+            </select>
+
+            <select
+              aria-label="Filter historical minimum square footage"
+              className="control-select"
+              value={minSqft}
+              onChange={(e) => setMinSqft(e.target.value as SqftFilter)}
+            >
+              {SQFT_OPTIONS.map((s) => (
+                <option key={s.key} value={s.key}>
+                  {s.label}
+                </option>
+              ))}
+            </select>
+
+            <select
+              aria-label="Sort historical listings"
+              className="control-select"
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value as SortOption)}
+            >
+              {SORT_OPTIONS.map((s) => (
+                <option key={s.key} value={s.key}>
+                  {s.label}
+                </option>
+              ))}
+            </select>
+
+            {hasAnyFilter && (
+              <button
+                type="button"
+                className="text-reset-btn"
+                onClick={resetFilters}
+              >
+                Reset filters
+              </button>
+            )}
+          </div>
+        </div>
       </div>
 
       {/* Month Summary Strip */}
@@ -292,8 +582,12 @@ export function HistoricalExplorer() {
             No {activeMonthLabel} ({activeYearText}) openings match those filters
           </h3>
           <p className="empty-results__copy">
-            Try switching to another month tab, year, or widening your filter.
+            Try switching to another month tab, season, or resetting your active
+            filters.
           </p>
+          <button type="button" className="primary-cta" onClick={resetFilters}>
+            Reset filters
+          </button>
         </div>
       ) : (
         <div className="listings-grid">

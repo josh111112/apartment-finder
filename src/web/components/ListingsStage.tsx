@@ -267,9 +267,21 @@ export function ListingsStage() {
               Bridge St, Westside &amp; Cherry St Rentals
             </h2>
             <p className="listings-lead tabular-nums">
-              Showing <strong>{filteredListings.length}</strong> of{" "}
-              {allListings.length} non-complex rentals across Westside (49504)
-              and Cherry St / Heritage Hill / East Hills (49503 &amp; 49506).
+              {datasetTab === "active" ? (
+                <>
+                  Showing <strong>{filteredListings.length}</strong> of{" "}
+                  {allListings.length} non-complex rentals across Westside
+                  (49504) and Cherry St / Heritage Hill / East Hills (49503
+                  &amp; 49506).
+                </>
+              ) : (
+                <>
+                  Exploring{" "}
+                  <strong>{historicalData.listings.length}</strong> past Jan–Jul{" "}
+                  {historicalData.targetYears.join(" & ")} non-complex openings
+                  from RentCast across 49504, 49503, and 49506.
+                </>
+              )}
             </p>
           </div>
           <div className="header-right-stack">

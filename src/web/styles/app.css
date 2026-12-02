@@ -1076,7 +1076,15 @@
   padding-top: 1.15rem;
   display: flex;
   flex-direction: column;
-  gap: 1.05rem;
+  gap: 0.95rem;
+}
+
+.historical-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
 }
 
 .month-tabs-strip {
@@ -1259,6 +1267,7 @@
   .header-jump-btn,
   .primary-cta,
   .step-rail__btn,
+  .dataset-switcher__btn,
   .filter-pill,
   .view-toggle__btn,
   .control-select,
