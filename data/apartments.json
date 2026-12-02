@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T05:54:23.352Z",
+  "generatedAt": "2026-12-02T14:51:51.904Z",
   "apartments": [
     {
       "id": "101-fuller-ave-se",
@@ -53,11 +53,11 @@
           "baths": 2.5,
           "sqft": 1350,
           "baseRent": 2600,
+          "effectiveMonthlyCost": 2600,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=40",
-          "effectiveMonthlyCost": 2600
+          "url": "https://american-realty.com/single-listing/?id=40"
         }
       ],
       "summary": {
@@ -79,7 +79,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=40"
@@ -138,11 +138,11 @@
           "baths": 2,
           "sqft": 1800,
           "baseRent": 2600,
+          "effectiveMonthlyCost": 2600,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1237",
-          "effectiveMonthlyCost": 2600
+          "url": "https://american-realty.com/single-listing/?id=1237"
         }
       ],
       "summary": {
@@ -164,180 +164,10 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1237"
-        ]
-      }
-    },
-    {
-      "id": "1021-park-st-sw",
-      "name": "1021 Park St SW",
-      "propertyType": "house",
-      "address": "1021 Park St SW, Grand Rapids, MI 49504",
-      "neighborhood": "Lakertown / SWAN",
-      "coordinates": {
-        "lat": 42.9585,
-        "lng": -85.68801
-      },
-      "websiteUrl": "https://american-realty.com/single-listing/?id=1138",
-      "availabilityUrl": "https://american-realty.com/single-listing/?id=1138",
-      "phone": null,
-      "managementCompany": "American Realty",
-      "yearBuilt": null,
-      "stories": null,
-      "petPolicy": null,
-      "parkingSummary": null,
-      "utilitiesIncluded": [],
-      "fees": {
-        "application": null,
-        "admin": null,
-        "deposit": null,
-        "monthlyParking": null,
-        "monthlyTrash": null,
-        "monthlyAmenity": null,
-        "monthlyPet": null,
-        "monthlyOther": []
-      },
-      "specials": [],
-      "amenities": {
-        "inUnitLaundry": null,
-        "balcony": null,
-        "gym": null,
-        "pool": null,
-        "ac": null,
-        "dishwasher": null,
-        "evCharging": null,
-        "rooftop": null,
-        "concierge": null,
-        "highlights": [
-          "Lakertown 6-bed / 3-bath house"
-        ]
-      },
-      "units": [
-        {
-          "unitId": "main",
-          "floorPlanName": "6 Bed / 3 Bath house",
-          "beds": 6,
-          "baths": 3,
-          "sqft": 2100,
-          "baseRent": 3900,
-          "effectiveMonthlyCost": 3900,
-          "availableDate": "2027-07-15",
-          "floor": null,
-          "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1138"
-        }
-      ],
-      "summary": {
-        "minRent": 3900,
-        "maxRent": 3900,
-        "minEffectiveCost": 3900,
-        "maxEffectiveCost": 3900,
-        "availableUnitCount": 1,
-        "bedsAvailable": [
-          6
-        ]
-      },
-      "user": {
-        "status": "new",
-        "rating": null,
-        "tourDate": null,
-        "notes": "",
-        "pros": [],
-        "cons": []
-      },
-      "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
-        "confidence": "verified",
-        "sourceUrls": [
-          "https://american-realty.com/single-listing/?id=1138"
-        ]
-      }
-    },
-    {
-      "id": "1025-park-st-sw",
-      "name": "1025 Park St SW",
-      "propertyType": "house",
-      "address": "1025 Park St SW, Grand Rapids, MI 49504",
-      "neighborhood": "Lakertown / SWAN",
-      "coordinates": {
-        "lat": 42.9585,
-        "lng": -85.68809
-      },
-      "websiteUrl": "https://american-realty.com/single-listing/?id=1017",
-      "availabilityUrl": "https://american-realty.com/single-listing/?id=1017",
-      "phone": null,
-      "managementCompany": "American Realty",
-      "yearBuilt": null,
-      "stories": null,
-      "petPolicy": null,
-      "parkingSummary": null,
-      "utilitiesIncluded": [],
-      "fees": {
-        "application": null,
-        "admin": null,
-        "deposit": null,
-        "monthlyParking": null,
-        "monthlyTrash": null,
-        "monthlyAmenity": null,
-        "monthlyPet": null,
-        "monthlyOther": []
-      },
-      "specials": [],
-      "amenities": {
-        "inUnitLaundry": null,
-        "balcony": null,
-        "gym": null,
-        "pool": null,
-        "ac": null,
-        "dishwasher": null,
-        "evCharging": null,
-        "rooftop": null,
-        "concierge": null,
-        "highlights": [
-          "Lakertown 4-bed house"
-        ]
-      },
-      "units": [
-        {
-          "unitId": "main",
-          "floorPlanName": "4 Bed / 1.5 Bath house",
-          "beds": 4,
-          "baths": 1.5,
-          "sqft": 1706,
-          "baseRent": 2300,
-          "effectiveMonthlyCost": 2300,
-          "availableDate": "2027-07-15",
-          "floor": null,
-          "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1017"
-        }
-      ],
-      "summary": {
-        "minRent": 2300,
-        "maxRent": 2300,
-        "minEffectiveCost": 2300,
-        "maxEffectiveCost": 2300,
-        "availableUnitCount": 1,
-        "bedsAvailable": [
-          4
-        ]
-      },
-      "user": {
-        "status": "new",
-        "rating": null,
-        "tourDate": null,
-        "notes": "",
-        "pros": [],
-        "cons": []
-      },
-      "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
-        "confidence": "verified",
-        "sourceUrls": [
-          "https://american-realty.com/single-listing/?id=1017"
         ]
       }
     },
@@ -419,7 +249,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=898"
@@ -509,7 +339,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=899"
@@ -568,11 +398,11 @@
           "baths": 5,
           "sqft": 2160,
           "baseRent": 3900,
+          "effectiveMonthlyCost": 3900,
           "availableDate": "2027-06-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1219",
-          "effectiveMonthlyCost": 3900
+          "url": "https://american-realty.com/single-listing/?id=1219"
         }
       ],
       "summary": {
@@ -594,7 +424,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1219"
@@ -679,7 +509,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=949"
@@ -764,7 +594,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=950"
@@ -827,11 +657,11 @@
           "baths": 1,
           "sqft": 892,
           "baseRent": 2100,
+          "effectiveMonthlyCost": 2100,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=971",
-          "effectiveMonthlyCost": 2100
+          "url": "https://american-realty.com/single-listing/?id=971"
         }
       ],
       "summary": {
@@ -853,7 +683,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=971"
@@ -938,7 +768,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=85"
@@ -1023,7 +853,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1018"
@@ -1084,11 +914,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1550,
+          "effectiveMonthlyCost": 1550,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/1051-race-1-ne/",
-          "effectiveMonthlyCost": 1550
+          "url": "https://www.fulton-group.com/properties/1051-race-1-ne/"
         }
       ],
       "summary": {
@@ -1110,7 +940,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/1051-race-1-ne/"
@@ -1195,7 +1025,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1120"
@@ -1258,11 +1088,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1825,
+          "effectiveMonthlyCost": 1825,
           "availableDate": "2027-05-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/1055-fulton-2-e/",
-          "effectiveMonthlyCost": 1825
+          "url": "https://www.fulton-group.com/properties/1055-fulton-2-e/"
         }
       ],
       "summary": {
@@ -1284,7 +1114,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/1055-fulton-2-e/"
@@ -1347,11 +1177,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1550,
+          "effectiveMonthlyCost": 1550,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/1055-fulton-4-e/",
-          "effectiveMonthlyCost": 1550
+          "url": "https://www.fulton-group.com/properties/1055-fulton-4-e/"
         }
       ],
       "summary": {
@@ -1373,7 +1203,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/1055-fulton-4-e/"
@@ -1436,11 +1266,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1825,
+          "effectiveMonthlyCost": 1825,
           "availableDate": "2027-05-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/1055-fulton-6-e/",
-          "effectiveMonthlyCost": 1825
+          "url": "https://www.fulton-group.com/properties/1055-fulton-6-e/"
         }
       ],
       "summary": {
@@ -1462,7 +1292,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/1055-fulton-6-e/"
@@ -1525,11 +1355,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1825,
+          "effectiveMonthlyCost": 1825,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/1055-fulton-7-e/",
-          "effectiveMonthlyCost": 1825
+          "url": "https://www.fulton-group.com/properties/1055-fulton-7-e/"
         }
       ],
       "summary": {
@@ -1551,7 +1381,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/1055-fulton-7-e/"
@@ -1642,7 +1472,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1275"
@@ -1732,7 +1562,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1273"
@@ -1791,11 +1621,11 @@
           "baths": 1,
           "sqft": 742,
           "baseRent": 2000,
+          "effectiveMonthlyCost": 2000,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1163",
-          "effectiveMonthlyCost": 2000
+          "url": "https://american-realty.com/single-listing/?id=1163"
         }
       ],
       "summary": {
@@ -1817,7 +1647,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1163"
@@ -1876,11 +1706,11 @@
           "baths": 1,
           "sqft": 425,
           "baseRent": 1200,
+          "effectiveMonthlyCost": 1200,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1226",
-          "effectiveMonthlyCost": 1200
+          "url": "https://american-realty.com/single-listing/?id=1226"
         }
       ],
       "summary": {
@@ -1902,7 +1732,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1226"
@@ -1963,11 +1793,11 @@
           "baths": 2,
           "sqft": null,
           "baseRent": 3150,
+          "effectiveMonthlyCost": 3150,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/107-diamond-1-se/",
-          "effectiveMonthlyCost": 3150
+          "url": "https://www.fulton-group.com/properties/107-diamond-1-se/"
         }
       ],
       "summary": {
@@ -1989,7 +1819,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/107-diamond-1-se/"
@@ -2050,11 +1880,11 @@
           "baths": 2,
           "sqft": null,
           "baseRent": 3150,
+          "effectiveMonthlyCost": 3150,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/107-diamond-2-se/",
-          "effectiveMonthlyCost": 3150
+          "url": "https://www.fulton-group.com/properties/107-diamond-2-se/"
         }
       ],
       "summary": {
@@ -2076,7 +1906,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/107-diamond-2-se/"
@@ -2161,7 +1991,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1049"
@@ -2246,7 +2076,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=289"
@@ -2331,7 +2161,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=288"
@@ -2416,7 +2246,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1230"
@@ -2479,11 +2309,11 @@
           "baths": 1,
           "sqft": 1030,
           "baseRent": 1950,
+          "effectiveMonthlyCost": 1950,
           "availableDate": "2027-05-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=991",
-          "effectiveMonthlyCost": 1950
+          "url": "https://american-realty.com/single-listing/?id=991"
         }
       ],
       "summary": {
@@ -2505,7 +2335,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=991"
@@ -2590,7 +2420,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=354"
@@ -2675,7 +2505,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=893"
@@ -2760,7 +2590,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=132"
@@ -2845,7 +2675,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=231"
@@ -2930,7 +2760,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=892"
@@ -2938,24 +2768,26 @@
       }
     },
     {
-      "id": "1150-sibley-st-nw",
-      "name": "1150 Sibley St NW",
+      "id": "1201-bridge-st-nw",
+      "name": "1201 Bridge St NW",
       "propertyType": "house",
-      "address": "1150 Sibley St NW, Grand Rapids, MI 49504",
-      "neighborhood": "Lakertown",
+      "address": "1201 Bridge St NW, Grand Rapids, MI 49504",
+      "neighborhood": "West Grand / Bridge St",
       "coordinates": {
-        "lat": 42.9669,
-        "lng": -85.69052
+        "lat": 42.9699,
+        "lng": -85.6915
       },
-      "websiteUrl": "https://american-realty.com/single-listing/?id=268",
-      "availabilityUrl": "https://american-realty.com/single-listing/?id=268",
+      "websiteUrl": "https://showmojo.com/l/af2f185087/1201-bridge-st-nw-grand-rapids-mi-49504?g=1&sd=true",
+      "availabilityUrl": "https://showmojo.com/l/af2f185087/1201-bridge-st-nw-grand-rapids-mi-49504?g=1&sd=true",
       "phone": null,
-      "managementCompany": "American Realty",
+      "managementCompany": "United Properties of West Michigan",
       "yearBuilt": null,
       "stories": null,
-      "petPolicy": null,
-      "parkingSummary": null,
-      "utilitiesIncluded": [],
+      "petPolicy": "Dogs ok, cats ok",
+      "parkingSummary": "Off-street parking",
+      "utilitiesIncluded": [
+        "Lawn Care"
+      ],
       "fees": {
         "application": null,
         "admin": null,
@@ -2964,46 +2796,54 @@
         "monthlyTrash": null,
         "monthlyAmenity": null,
         "monthlyPet": null,
-        "monthlyOther": []
+        "monthlyOther": [
+          {
+            "label": "Resident Benefit Package",
+            "amount": 25
+          }
+        ]
       },
       "specials": [],
       "amenities": {
-        "inUnitLaundry": null,
+        "inUnitLaundry": true,
         "balcony": null,
         "gym": null,
         "pool": null,
-        "ac": null,
-        "dishwasher": null,
+        "ac": true,
+        "dishwasher": true,
         "evCharging": null,
         "rooftop": null,
         "concierge": null,
         "highlights": [
-          "Lakertown 5-bed house"
+          "Pre-lease available July 14, 2027 right on Bridge St NW",
+          "Central A/C, main-floor laundry room with W/D included",
+          "Stainless steel appliances, dishwasher, covered front porch & deck",
+          "Mandatory $25/mo Resident Benefit Package included in effective cost"
         ]
       },
       "units": [
         {
           "unitId": "main",
-          "floorPlanName": "5 Bed / 2.5 Bath house",
-          "beds": 5,
-          "baths": 2.5,
-          "sqft": 1828,
-          "baseRent": 3100,
-          "effectiveMonthlyCost": 3100,
-          "availableDate": "2027-06-01",
+          "floorPlanName": "4 Bed / 2 Bath house",
+          "beds": 4,
+          "baths": 2,
+          "sqft": 1305,
+          "baseRent": 2495,
+          "availableDate": "2027-07-14",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=268"
+          "url": "https://showmojo.com/l/af2f185087/1201-bridge-st-nw-grand-rapids-mi-49504?g=1&sd=true",
+          "effectiveMonthlyCost": 2520
         }
       ],
       "summary": {
-        "minRent": 3100,
-        "maxRent": 3100,
-        "minEffectiveCost": 3100,
-        "maxEffectiveCost": 3100,
+        "minRent": 2495,
+        "maxRent": 2495,
+        "minEffectiveCost": 2520,
+        "maxEffectiveCost": 2520,
         "availableUnitCount": 1,
         "bedsAvailable": [
-          5
+          4
         ]
       },
       "user": {
@@ -3015,10 +2855,10 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
-          "https://american-realty.com/single-listing/?id=268"
+          "https://showmojo.com/l/af2f185087/1201-bridge-st-nw-grand-rapids-mi-49504?g=1&sd=true"
         ]
       }
     },
@@ -3100,7 +2940,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=17"
@@ -3185,7 +3025,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=787"
@@ -3270,7 +3110,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=18"
@@ -3355,7 +3195,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=356"
@@ -3414,11 +3254,11 @@
           "baths": 1.5,
           "sqft": 1900,
           "baseRent": 2400,
+          "effectiveMonthlyCost": 2400,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1101",
-          "effectiveMonthlyCost": 2400
+          "url": "https://american-realty.com/single-listing/?id=1101"
         }
       ],
       "summary": {
@@ -3440,7 +3280,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1101"
@@ -3525,7 +3365,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=357"
@@ -3615,7 +3455,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1072"
@@ -3706,7 +3546,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/141-lexington-sw/"
@@ -3791,7 +3631,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=38"
@@ -3876,7 +3716,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=57"
@@ -3966,7 +3806,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/146-gold-2-sw/"
@@ -4056,7 +3896,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/148-gold-2-sw/"
@@ -4117,11 +3957,11 @@
           "baths": 1.5,
           "sqft": null,
           "baseRent": 1700,
+          "effectiveMonthlyCost": 1700,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/15-dwight-1-se/",
-          "effectiveMonthlyCost": 1700
+          "url": "https://www.fulton-group.com/properties/15-dwight-1-se/"
         }
       ],
       "summary": {
@@ -4143,7 +3983,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/15-dwight-1-se/"
@@ -4228,7 +4068,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1128"
@@ -4290,11 +4130,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1425,
+          "effectiveMonthlyCost": 1425,
           "availableDate": "2027-05-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/16-fuller-2-se/",
-          "effectiveMonthlyCost": 1425
+          "url": "https://www.fulton-group.com/properties/16-fuller-2-se/"
         }
       ],
       "summary": {
@@ -4316,7 +4156,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/16-fuller-2-se/"
@@ -4401,7 +4241,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=368"
@@ -4462,11 +4302,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1700,
+          "effectiveMonthlyCost": 1700,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/18-caroline-pl-ne/",
-          "effectiveMonthlyCost": 1700
+          "url": "https://www.fulton-group.com/properties/18-caroline-pl-ne/"
         }
       ],
       "summary": {
@@ -4488,10 +4328,105 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/18-caroline-pl-ne/"
+        ]
+      }
+    },
+    {
+      "id": "18-gold-ave-sw",
+      "name": "18 Gold Ave SW",
+      "propertyType": "house",
+      "address": "18 Gold Ave SW, Grand Rapids, MI 49504",
+      "neighborhood": "SWAN / Westside",
+      "coordinates": {
+        "lat": 42.96304,
+        "lng": -85.6832
+      },
+      "websiteUrl": "https://showmojo.com/l/c7fcaa10e1/18-gold-ave-sw-grand-rapids-mi-49504?g=1&sd=true",
+      "availabilityUrl": "https://showmojo.com/l/c7fcaa10e1/18-gold-ave-sw-grand-rapids-mi-49504?g=1&sd=true",
+      "phone": null,
+      "managementCompany": "United Properties of West Michigan",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "Dogs ok, cats ok",
+      "parkingSummary": "Off-street parking",
+      "utilitiesIncluded": [
+        "Lawn Care"
+      ],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": null,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": [
+          {
+            "label": "Resident Benefit Package",
+            "amount": 25
+          }
+        ]
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": true,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": true,
+        "dishwasher": true,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "Pre-lease available July 6, 2027 (lease ends June 30)",
+          "Central A/C, stainless steel appliances, dishwasher & microwave",
+          "Covered front porch, three-season porch & basement",
+          "Mandatory $25/mo Resident Benefit Package included in effective cost"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "4 Bed / 2 Bath house",
+          "beds": 4,
+          "baths": 2,
+          "sqft": 1540,
+          "baseRent": 2495,
+          "availableDate": "2027-07-06",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://showmojo.com/l/c7fcaa10e1/18-gold-ave-sw-grand-rapids-mi-49504?g=1&sd=true",
+          "effectiveMonthlyCost": 2520
+        }
+      ],
+      "summary": {
+        "minRent": 2495,
+        "maxRent": 2495,
+        "minEffectiveCost": 2520,
+        "maxEffectiveCost": 2520,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          4
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
+        "confidence": "verified",
+        "sourceUrls": [
+          "https://showmojo.com/l/c7fcaa10e1/18-gold-ave-sw-grand-rapids-mi-49504?g=1&sd=true"
         ]
       }
     },
@@ -4549,11 +4484,11 @@
           "baths": 2,
           "sqft": null,
           "baseRent": 2900,
+          "effectiveMonthlyCost": 2900,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/20-dwight-se/",
-          "effectiveMonthlyCost": 2900
+          "url": "https://www.fulton-group.com/properties/20-dwight-se/"
         }
       ],
       "summary": {
@@ -4575,7 +4510,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/20-dwight-se/"
@@ -4638,11 +4573,11 @@
           "baths": 1,
           "sqft": 835,
           "baseRent": 1450,
+          "effectiveMonthlyCost": 1450,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1104",
-          "effectiveMonthlyCost": 1450
+          "url": "https://american-realty.com/single-listing/?id=1104"
         }
       ],
       "summary": {
@@ -4664,7 +4599,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1104"
@@ -4725,11 +4660,11 @@
           "baths": 1.5,
           "sqft": null,
           "baseRent": 2525,
+          "effectiveMonthlyCost": 2525,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/201-fuller-ne/",
-          "effectiveMonthlyCost": 2525
+          "url": "https://www.fulton-group.com/properties/201-fuller-ne/"
         }
       ],
       "summary": {
@@ -4751,7 +4686,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/201-fuller-ne/"
@@ -4836,7 +4771,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=263"
@@ -4921,7 +4856,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=19"
@@ -5006,7 +4941,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=778"
@@ -5091,7 +5026,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1052"
@@ -5176,7 +5111,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=3"
@@ -5261,7 +5196,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=21"
@@ -5346,7 +5281,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=63"
@@ -5431,7 +5366,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=119"
@@ -5516,7 +5451,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1209"
@@ -5601,7 +5536,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=846"
@@ -5663,11 +5598,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1750,
+          "effectiveMonthlyCost": 1750,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/24-lafayette-1-se/",
-          "effectiveMonthlyCost": 1750
+          "url": "https://www.fulton-group.com/properties/24-lafayette-1-se/"
         }
       ],
       "summary": {
@@ -5689,7 +5624,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/24-lafayette-1-se/"
@@ -5751,11 +5686,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1750,
+          "effectiveMonthlyCost": 1750,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/24-lafayette-3-se/",
-          "effectiveMonthlyCost": 1750
+          "url": "https://www.fulton-group.com/properties/24-lafayette-3-se/"
         }
       ],
       "summary": {
@@ -5777,7 +5712,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/24-lafayette-3-se/"
@@ -5839,11 +5774,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1750,
+          "effectiveMonthlyCost": 1750,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/24-lafayette-se-5/",
-          "effectiveMonthlyCost": 1750
+          "url": "https://www.fulton-group.com/properties/24-lafayette-se-5/"
         }
       ],
       "summary": {
@@ -5865,7 +5800,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/24-lafayette-se-5/"
@@ -5928,11 +5863,11 @@
           "baths": 1,
           "sqft": 1206,
           "baseRent": 1800,
+          "effectiveMonthlyCost": 1800,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=182",
-          "effectiveMonthlyCost": 1800
+          "url": "https://american-realty.com/single-listing/?id=182"
         }
       ],
       "summary": {
@@ -5954,7 +5889,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=182"
@@ -6039,7 +5974,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1215"
@@ -6124,7 +6059,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1252"
@@ -6209,7 +6144,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1254"
@@ -6294,7 +6229,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1255"
@@ -6379,100 +6314,10 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1256"
-        ]
-      }
-    },
-    {
-      "id": "250-national-ave-nw-upper",
-      "name": "250 National Ave NW (Upper)",
-      "propertyType": "duplex",
-      "address": "250 National Ave NW (Upper), Grand Rapids, MI 49504",
-      "neighborhood": "Lakertown / Westside Connection",
-      "coordinates": {
-        "lat": 42.96692,
-        "lng": -85.6849
-      },
-      "websiteUrl": "https://american-realty.com/single-listing/?id=771",
-      "availabilityUrl": "https://american-realty.com/single-listing/?id=771",
-      "phone": null,
-      "managementCompany": "American Realty",
-      "yearBuilt": null,
-      "stories": null,
-      "petPolicy": "Pets Allowed",
-      "parkingSummary": "On-Street",
-      "utilitiesIncluded": [
-        "Lawn",
-        "Snow Removal"
-      ],
-      "fees": {
-        "application": null,
-        "admin": null,
-        "deposit": null,
-        "monthlyParking": null,
-        "monthlyTrash": null,
-        "monthlyAmenity": null,
-        "monthlyPet": null,
-        "monthlyOther": []
-      },
-      "specials": [],
-      "amenities": {
-        "inUnitLaundry": true,
-        "balcony": null,
-        "gym": null,
-        "pool": null,
-        "ac": false,
-        "dishwasher": true,
-        "evCharging": null,
-        "rooftop": null,
-        "concierge": null,
-        "highlights": [
-          "Upper duplex right down the road from Bridge Street Market & GVSU",
-          "In-unit washer/dryer, dishwasher, deck",
-          "Bright modern interior"
-        ]
-      },
-      "units": [
-        {
-          "unitId": "main",
-          "floorPlanName": "2 Bed / 1 Bath duplex",
-          "beds": 2,
-          "baths": 1,
-          "sqft": 900,
-          "baseRent": 1400,
-          "effectiveMonthlyCost": 1400,
-          "availableDate": "2027-07-01",
-          "floor": null,
-          "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=771"
-        }
-      ],
-      "summary": {
-        "minRent": 1400,
-        "maxRent": 1400,
-        "minEffectiveCost": 1400,
-        "maxEffectiveCost": 1400,
-        "availableUnitCount": 1,
-        "bedsAvailable": [
-          2
-        ]
-      },
-      "user": {
-        "status": "new",
-        "rating": null,
-        "tourDate": null,
-        "notes": "",
-        "pros": [],
-        "cons": []
-      },
-      "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
-        "confidence": "verified",
-        "sourceUrls": [
-          "https://american-realty.com/single-listing/?id=771"
         ]
       }
     },
@@ -6554,7 +6399,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=367"
@@ -6639,7 +6484,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=287"
@@ -6724,7 +6569,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=66"
@@ -6809,7 +6654,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=251"
@@ -6894,7 +6739,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=801"
@@ -6984,7 +6829,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1057"
@@ -7069,7 +6914,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1095"
@@ -7154,7 +6999,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1096"
@@ -7217,11 +7062,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1550,
+          "effectiveMonthlyCost": 1550,
           "availableDate": "2027-05-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/302-fulton-5-se/",
-          "effectiveMonthlyCost": 1550
+          "url": "https://www.fulton-group.com/properties/302-fulton-5-se/"
         }
       ],
       "summary": {
@@ -7243,7 +7088,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/302-fulton-5-se/"
@@ -7306,11 +7151,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1275,
+          "effectiveMonthlyCost": 1275,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/303-fulton-3-e/",
-          "effectiveMonthlyCost": 1275
+          "url": "https://www.fulton-group.com/properties/303-fulton-3-e/"
         }
       ],
       "summary": {
@@ -7332,7 +7177,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/303-fulton-3-e/"
@@ -7417,7 +7262,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=816"
@@ -7502,7 +7347,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=68"
@@ -7587,7 +7432,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1110"
@@ -7672,7 +7517,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=503"
@@ -7757,7 +7602,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=295"
@@ -7818,11 +7663,11 @@
           "baths": 2,
           "sqft": null,
           "baseRent": 1750,
+          "effectiveMonthlyCost": 1750,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/32-dwight-1-se/",
-          "effectiveMonthlyCost": 1750
+          "url": "https://www.fulton-group.com/properties/32-dwight-1-se/"
         }
       ],
       "summary": {
@@ -7844,7 +7689,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/32-dwight-1-se/"
@@ -7929,7 +7774,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1079"
@@ -7992,11 +7837,11 @@
           "baths": 1,
           "sqft": 790,
           "baseRent": 1400,
+          "effectiveMonthlyCost": 1400,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1182",
-          "effectiveMonthlyCost": 1400
+          "url": "https://american-realty.com/single-listing/?id=1182"
         }
       ],
       "summary": {
@@ -8018,7 +7863,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1182"
@@ -8078,11 +7923,11 @@
           "baths": 1,
           "sqft": 750,
           "baseRent": 1200,
+          "effectiveMonthlyCost": 1200,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1185",
-          "effectiveMonthlyCost": 1200
+          "url": "https://american-realty.com/single-listing/?id=1185"
         }
       ],
       "summary": {
@@ -8104,7 +7949,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1185"
@@ -8165,11 +8010,11 @@
           "baths": 4.5,
           "sqft": null,
           "baseRent": 3275,
+          "effectiveMonthlyCost": 3275,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/336-donald-pl-se/",
-          "effectiveMonthlyCost": 3275
+          "url": "https://www.fulton-group.com/properties/336-donald-pl-se/"
         }
       ],
       "summary": {
@@ -8191,99 +8036,10 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/336-donald-pl-se/"
-        ]
-      }
-    },
-    {
-      "id": "338-eureka-ave-se-1",
-      "name": "338 Eureka Ave SE #1",
-      "propertyType": "duplex",
-      "address": "338 Eureka Ave SE 1, Grand Rapids, MI 49506",
-      "neighborhood": "East Hills",
-      "coordinates": {
-        "lat": 42.9584,
-        "lng": -85.6448
-      },
-      "websiteUrl": "https://american-realty.com/single-listing/?id=73",
-      "availabilityUrl": "https://american-realty.com/single-listing/?id=73",
-      "phone": null,
-      "managementCompany": "American Realty",
-      "yearBuilt": null,
-      "stories": null,
-      "petPolicy": "Pets Allowed",
-      "parkingSummary": "On-Street",
-      "utilitiesIncluded": [
-        "Lawn",
-        "Snow Removal"
-      ],
-      "fees": {
-        "application": null,
-        "admin": null,
-        "deposit": null,
-        "monthlyParking": null,
-        "monthlyTrash": null,
-        "monthlyAmenity": null,
-        "monthlyPet": null,
-        "monthlyOther": []
-      },
-      "specials": [],
-      "amenities": {
-        "inUnitLaundry": true,
-        "balcony": null,
-        "gym": null,
-        "pool": null,
-        "ac": true,
-        "dishwasher": true,
-        "evCharging": null,
-        "rooftop": null,
-        "concierge": null,
-        "highlights": [
-          "Remodeled historic home off Cherry St SE with central A/C",
-          "Hardwood floors, fireplace, large front & enclosed rear porch"
-        ]
-      },
-      "units": [
-        {
-          "unitId": "main",
-          "floorPlanName": "2 Bed / 1 Bath duplex",
-          "beds": 2,
-          "baths": 1,
-          "sqft": 939,
-          "baseRent": 1900,
-          "availableDate": "2027-05-15",
-          "floor": null,
-          "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=73",
-          "effectiveMonthlyCost": 1900
-        }
-      ],
-      "summary": {
-        "minRent": 1900,
-        "maxRent": 1900,
-        "minEffectiveCost": 1900,
-        "maxEffectiveCost": 1900,
-        "availableUnitCount": 1,
-        "bedsAvailable": [
-          2
-        ]
-      },
-      "user": {
-        "status": "new",
-        "rating": null,
-        "tourDate": null,
-        "notes": "",
-        "pros": [],
-        "cons": []
-      },
-      "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
-        "confidence": "verified",
-        "sourceUrls": [
-          "https://american-realty.com/single-listing/?id=73"
         ]
       }
     },
@@ -8339,11 +8095,11 @@
           "baths": 1,
           "sqft": 939,
           "baseRent": 2000,
+          "effectiveMonthlyCost": 2000,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=211",
-          "effectiveMonthlyCost": 2000
+          "url": "https://american-realty.com/single-listing/?id=211"
         }
       ],
       "summary": {
@@ -8365,7 +8121,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=211"
@@ -8424,11 +8180,11 @@
           "baths": 2.5,
           "sqft": 2400,
           "baseRent": 3650,
+          "effectiveMonthlyCost": 3650,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1050",
-          "effectiveMonthlyCost": 3650
+          "url": "https://american-realty.com/single-listing/?id=1050"
         }
       ],
       "summary": {
@@ -8450,7 +8206,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1050"
@@ -8535,7 +8291,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=879"
@@ -8620,7 +8376,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=902"
@@ -8679,11 +8435,11 @@
           "baths": 2,
           "sqft": 1184,
           "baseRent": 2600,
+          "effectiveMonthlyCost": 2600,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=147",
-          "effectiveMonthlyCost": 2600
+          "url": "https://american-realty.com/single-listing/?id=147"
         }
       ],
       "summary": {
@@ -8705,7 +8461,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=147"
@@ -8764,11 +8520,11 @@
           "baths": 2,
           "sqft": 1184,
           "baseRent": 2600,
+          "effectiveMonthlyCost": 2600,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=149",
-          "effectiveMonthlyCost": 2600
+          "url": "https://american-realty.com/single-listing/?id=149"
         }
       ],
       "summary": {
@@ -8790,7 +8546,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=149"
@@ -8851,11 +8607,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1700,
+          "effectiveMonthlyCost": 1700,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/36-dwight-2-se/",
-          "effectiveMonthlyCost": 1700
+          "url": "https://www.fulton-group.com/properties/36-dwight-2-se/"
         }
       ],
       "summary": {
@@ -8877,7 +8633,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/36-dwight-2-se/"
@@ -8962,7 +8718,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=128"
@@ -9047,7 +8803,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1280"
@@ -9132,7 +8888,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1281"
@@ -9217,7 +8973,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=878"
@@ -9308,98 +9064,10 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1161"
-        ]
-      }
-    },
-    {
-      "id": "416-lane-ave-nw-2",
-      "name": "416 Lane Ave NW #2",
-      "propertyType": "duplex",
-      "address": "416 Lane Ave NW #2, Grand Rapids, MI 49504",
-      "neighborhood": "West Grand",
-      "coordinates": {
-        "lat": 42.96933,
-        "lng": -85.6918
-      },
-      "websiteUrl": "https://american-realty.com/single-listing/?id=1162",
-      "availabilityUrl": "https://american-realty.com/single-listing/?id=1162",
-      "phone": null,
-      "managementCompany": "American Realty",
-      "yearBuilt": null,
-      "stories": null,
-      "petPolicy": "Pets Allowed",
-      "parkingSummary": "1 Stall Garage",
-      "utilitiesIncluded": [],
-      "fees": {
-        "application": null,
-        "admin": null,
-        "deposit": null,
-        "monthlyParking": 0,
-        "monthlyTrash": null,
-        "monthlyAmenity": null,
-        "monthlyPet": null,
-        "monthlyOther": []
-      },
-      "specials": [],
-      "amenities": {
-        "inUnitLaundry": true,
-        "balcony": null,
-        "gym": null,
-        "pool": null,
-        "ac": false,
-        "dishwasher": false,
-        "evCharging": null,
-        "rooftop": null,
-        "concierge": null,
-        "highlights": [
-          "Duplex near Bridge Street Market & New Holland Brewing",
-          "1-stall garage",
-          "Washer & dryer included",
-          "Newly renovated, spacious yard"
-        ]
-      },
-      "units": [
-        {
-          "unitId": "main",
-          "floorPlanName": "2 Bed / 1 Bath duplex",
-          "beds": 2,
-          "baths": 1,
-          "sqft": 957,
-          "baseRent": 1300,
-          "effectiveMonthlyCost": 1300,
-          "availableDate": "2027-05-15",
-          "floor": null,
-          "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1162"
-        }
-      ],
-      "summary": {
-        "minRent": 1300,
-        "maxRent": 1300,
-        "minEffectiveCost": 1300,
-        "maxEffectiveCost": 1300,
-        "availableUnitCount": 1,
-        "bedsAvailable": [
-          2
-        ]
-      },
-      "user": {
-        "status": "new",
-        "rating": null,
-        "tourDate": null,
-        "notes": "",
-        "pros": [],
-        "cons": []
-      },
-      "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
-        "confidence": "verified",
-        "sourceUrls": [
-          "https://american-realty.com/single-listing/?id=1162"
         ]
       }
     },
@@ -9457,11 +9125,11 @@
           "baths": 1.5,
           "sqft": null,
           "baseRent": 2750,
+          "effectiveMonthlyCost": 2750,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/43-mayfield-ne/",
-          "effectiveMonthlyCost": 2750
+          "url": "https://www.fulton-group.com/properties/43-mayfield-ne/"
         }
       ],
       "summary": {
@@ -9483,95 +9151,10 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/43-mayfield-ne/"
-        ]
-      }
-    },
-    {
-      "id": "44-john-ball-park-dr-nw",
-      "name": "44 John Ball Park Dr NW",
-      "propertyType": "house",
-      "address": "44 John Ball Park Dr NW, Grand Rapids, MI 49504",
-      "neighborhood": "Lakertown",
-      "coordinates": {
-        "lat": 42.9585,
-        "lng": -85.66896
-      },
-      "websiteUrl": "https://american-realty.com/single-listing/?id=923",
-      "availabilityUrl": "https://american-realty.com/single-listing/?id=923",
-      "phone": null,
-      "managementCompany": "American Realty",
-      "yearBuilt": null,
-      "stories": null,
-      "petPolicy": null,
-      "parkingSummary": null,
-      "utilitiesIncluded": [],
-      "fees": {
-        "application": null,
-        "admin": null,
-        "deposit": null,
-        "monthlyParking": null,
-        "monthlyTrash": null,
-        "monthlyAmenity": null,
-        "monthlyPet": null,
-        "monthlyOther": []
-      },
-      "specials": [],
-      "amenities": {
-        "inUnitLaundry": null,
-        "balcony": null,
-        "gym": null,
-        "pool": null,
-        "ac": null,
-        "dishwasher": null,
-        "evCharging": null,
-        "rooftop": null,
-        "concierge": null,
-        "highlights": [
-          "Lakertown 5-bed house"
-        ]
-      },
-      "units": [
-        {
-          "unitId": "main",
-          "floorPlanName": "5 Bed / 2.5 Bath house",
-          "beds": 5,
-          "baths": 2.5,
-          "sqft": 1700,
-          "baseRent": 3100,
-          "effectiveMonthlyCost": 3100,
-          "availableDate": "2027-06-15",
-          "floor": null,
-          "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=923"
-        }
-      ],
-      "summary": {
-        "minRent": 3100,
-        "maxRent": 3100,
-        "minEffectiveCost": 3100,
-        "maxEffectiveCost": 3100,
-        "availableUnitCount": 1,
-        "bedsAvailable": [
-          5
-        ]
-      },
-      "user": {
-        "status": "new",
-        "rating": null,
-        "tourDate": null,
-        "notes": "",
-        "pros": [],
-        "cons": []
-      },
-      "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
-        "confidence": "verified",
-        "sourceUrls": [
-          "https://american-realty.com/single-listing/?id=923"
         ]
       }
     },
@@ -9653,7 +9236,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=738"
@@ -9738,7 +9321,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=37"
@@ -9797,11 +9380,11 @@
           "baths": 1,
           "sqft": 1312,
           "baseRent": 2000,
+          "effectiveMonthlyCost": 2000,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1260",
-          "effectiveMonthlyCost": 2000
+          "url": "https://american-realty.com/single-listing/?id=1260"
         }
       ],
       "summary": {
@@ -9823,7 +9406,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1260"
@@ -9886,11 +9469,11 @@
           "baths": 1,
           "sqft": 1136,
           "baseRent": 1800,
+          "effectiveMonthlyCost": 1800,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1261",
-          "effectiveMonthlyCost": 1800
+          "url": "https://american-realty.com/single-listing/?id=1261"
         }
       ],
       "summary": {
@@ -9912,7 +9495,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1261"
@@ -9971,11 +9554,11 @@
           "baths": 2,
           "sqft": 2058,
           "baseRent": 2600,
+          "effectiveMonthlyCost": 2600,
           "availableDate": "2027-07-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1011",
-          "effectiveMonthlyCost": 2600
+          "url": "https://american-realty.com/single-listing/?id=1011"
         }
       ],
       "summary": {
@@ -9997,7 +9580,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1011"
@@ -10056,11 +9639,11 @@
           "baths": 2.5,
           "sqft": 1888,
           "baseRent": 2850,
+          "effectiveMonthlyCost": 2850,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=891",
-          "effectiveMonthlyCost": 2850
+          "url": "https://american-realty.com/single-listing/?id=891"
         }
       ],
       "summary": {
@@ -10082,7 +9665,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=891"
@@ -10141,11 +9724,11 @@
           "baths": 1,
           "sqft": 1050,
           "baseRent": 1750,
+          "effectiveMonthlyCost": 1750,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=177",
-          "effectiveMonthlyCost": 1750
+          "url": "https://american-realty.com/single-listing/?id=177"
         }
       ],
       "summary": {
@@ -10167,7 +9750,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=177"
@@ -10252,7 +9835,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=133"
@@ -10337,7 +9920,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=820"
@@ -10396,11 +9979,11 @@
           "baths": 2,
           "sqft": 1626,
           "baseRent": 3050,
+          "effectiveMonthlyCost": 3050,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=814",
-          "effectiveMonthlyCost": 3050
+          "url": "https://american-realty.com/single-listing/?id=814"
         }
       ],
       "summary": {
@@ -10422,7 +10005,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=814"
@@ -10510,7 +10093,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1282"
@@ -10573,11 +10156,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1475,
+          "effectiveMonthlyCost": 1475,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/550-paris-6-se/",
-          "effectiveMonthlyCost": 1475
+          "url": "https://www.fulton-group.com/properties/550-paris-6-se/"
         }
       ],
       "summary": {
@@ -10599,7 +10182,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/550-paris-6-se/"
@@ -10684,7 +10267,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=11"
@@ -10743,11 +10326,11 @@
           "baths": 2,
           "sqft": 1680,
           "baseRent": 2800,
+          "effectiveMonthlyCost": 2800,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=283",
-          "effectiveMonthlyCost": 2800
+          "url": "https://american-realty.com/single-listing/?id=283"
         }
       ],
       "summary": {
@@ -10769,7 +10352,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=283"
@@ -10863,7 +10446,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/604-chatham-1-nw/"
@@ -10957,7 +10540,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/604-chatham-3-nw/"
@@ -11020,11 +10603,11 @@
           "baths": 1,
           "sqft": 1017,
           "baseRent": 2100,
+          "effectiveMonthlyCost": 2100,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=784",
-          "effectiveMonthlyCost": 2100
+          "url": "https://american-realty.com/single-listing/?id=784"
         }
       ],
       "summary": {
@@ -11046,7 +10629,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=784"
@@ -11131,10 +10714,103 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1059"
+        ]
+      }
+    },
+    {
+      "id": "614-lake-michigan-dr-nw",
+      "name": "614 Lake Michigan Dr NW",
+      "propertyType": "house",
+      "address": "614 Lake Michigan Dr NW, Grand Rapids, MI 49504",
+      "neighborhood": "Westside / Bridge St",
+      "coordinates": {
+        "lat": 42.9652,
+        "lng": -85.6801
+      },
+      "websiteUrl": "https://showmojo.com/l/f9e4b220cf/614-lake-michigan-dr-nw-grand-rapids-mi-49504?g=1&sd=true",
+      "availabilityUrl": "https://showmojo.com/l/f9e4b220cf/614-lake-michigan-dr-nw-grand-rapids-mi-49504?g=1&sd=true",
+      "phone": null,
+      "managementCompany": "United Properties of West Michigan",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "Dogs ok, cats ok",
+      "parkingSummary": "Off-street parking",
+      "utilitiesIncluded": [],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": null,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": [
+          {
+            "label": "Resident Benefit Package",
+            "amount": 25
+          }
+        ]
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": true,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": true,
+        "dishwasher": true,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "Pre-lease available July 15, 2027 — 2 blocks from GVSU Downtown Campus",
+          "Recently updated with central A/C, stainless steel appliances & dishwasher",
+          "Covered front porch & basement; washer/dryer included",
+          "Mandatory $25/mo Resident Benefit Package included in effective cost"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "5 Bed / 2 Bath house",
+          "beds": 5,
+          "baths": 2,
+          "sqft": 1738,
+          "baseRent": 2795,
+          "availableDate": "2027-07-15",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://showmojo.com/l/f9e4b220cf/614-lake-michigan-dr-nw-grand-rapids-mi-49504?g=1&sd=true",
+          "effectiveMonthlyCost": 2820
+        }
+      ],
+      "summary": {
+        "minRent": 2795,
+        "maxRent": 2795,
+        "minEffectiveCost": 2820,
+        "maxEffectiveCost": 2820,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          5
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
+        "confidence": "verified",
+        "sourceUrls": [
+          "https://showmojo.com/l/f9e4b220cf/614-lake-michigan-dr-nw-grand-rapids-mi-49504?g=1&sd=true"
         ]
       }
     },
@@ -11216,7 +10892,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1000"
@@ -11275,11 +10951,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1000,
+          "effectiveMonthlyCost": 1000,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1181",
-          "effectiveMonthlyCost": 1000
+          "url": "https://american-realty.com/single-listing/?id=1181"
         }
       ],
       "summary": {
@@ -11301,7 +10977,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1181"
@@ -11386,7 +11062,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1102"
@@ -11471,7 +11147,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1228"
@@ -11530,11 +11206,11 @@
           "baths": 2,
           "sqft": 1915,
           "baseRent": 3050,
+          "effectiveMonthlyCost": 3050,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=366",
-          "effectiveMonthlyCost": 3050
+          "url": "https://american-realty.com/single-listing/?id=366"
         }
       ],
       "summary": {
@@ -11556,7 +11232,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=366"
@@ -11615,11 +11291,11 @@
           "baths": 2.5,
           "sqft": 1854,
           "baseRent": 2500,
+          "effectiveMonthlyCost": 2500,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=1014",
-          "effectiveMonthlyCost": 2500
+          "url": "https://american-realty.com/single-listing/?id=1014"
         }
       ],
       "summary": {
@@ -11641,7 +11317,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1014"
@@ -11726,7 +11402,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=895"
@@ -11811,7 +11487,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1070"
@@ -11896,7 +11572,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1071"
@@ -11957,11 +11633,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1700,
+          "effectiveMonthlyCost": 1700,
           "availableDate": "2027-05-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/735-baldwin-1-se/",
-          "effectiveMonthlyCost": 1700
+          "url": "https://www.fulton-group.com/properties/735-baldwin-1-se/"
         }
       ],
       "summary": {
@@ -11983,7 +11659,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/735-baldwin-1-se/"
@@ -12044,11 +11720,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1700,
+          "effectiveMonthlyCost": 1700,
           "availableDate": "2027-05-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/735-baldwin-2-se/",
-          "effectiveMonthlyCost": 1700
+          "url": "https://www.fulton-group.com/properties/735-baldwin-2-se/"
         }
       ],
       "summary": {
@@ -12070,7 +11746,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/735-baldwin-2-se/"
@@ -12133,11 +11809,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1650,
+          "effectiveMonthlyCost": 1650,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/736-cherry-street-4-se/",
-          "effectiveMonthlyCost": 1650
+          "url": "https://www.fulton-group.com/properties/736-cherry-street-4-se/"
         }
       ],
       "summary": {
@@ -12159,10 +11835,103 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/736-cherry-street-4-se/"
+        ]
+      }
+    },
+    {
+      "id": "749-chatham-st-nw",
+      "name": "749 Chatham St NW",
+      "propertyType": "house",
+      "address": "749 Chatham St NW, Grand Rapids, MI 49504",
+      "neighborhood": "SWAN / Westside",
+      "coordinates": {
+        "lat": 42.9682,
+        "lng": -85.6827
+      },
+      "websiteUrl": "https://showmojo.com/l/8ee4162068/749-chatham-st-nw-grand-rapids-mi-49504?g=1&sd=true",
+      "availabilityUrl": "https://showmojo.com/l/8ee4162068/749-chatham-st-nw-grand-rapids-mi-49504?g=1&sd=true",
+      "phone": null,
+      "managementCompany": "United Properties of West Michigan",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "Dogs ok, cats ok",
+      "parkingSummary": "Off-street parking",
+      "utilitiesIncluded": [],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": null,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": [
+          {
+            "label": "Resident Benefit Package",
+            "amount": 25
+          }
+        ]
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": true,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": true,
+        "dishwasher": true,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "Pre-lease available July 15, 2027 (lease ends June 30)",
+          "Large fenced-in backyard, shed, covered front porch & basement",
+          "Window-unit A/C, dishwasher, washer/dryer included",
+          "Mandatory $25/mo Resident Benefit Package included in effective cost"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "4 Bed / 2 Bath house",
+          "beds": 4,
+          "baths": 2,
+          "sqft": 1320,
+          "baseRent": 2395,
+          "availableDate": "2027-07-15",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://showmojo.com/l/8ee4162068/749-chatham-st-nw-grand-rapids-mi-49504?g=1&sd=true",
+          "effectiveMonthlyCost": 2420
+        }
+      ],
+      "summary": {
+        "minRent": 2395,
+        "maxRent": 2395,
+        "minEffectiveCost": 2420,
+        "maxEffectiveCost": 2420,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          4
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
+        "confidence": "verified",
+        "sourceUrls": [
+          "https://showmojo.com/l/8ee4162068/749-chatham-st-nw-grand-rapids-mi-49504?g=1&sd=true"
         ]
       }
     },
@@ -12244,7 +12013,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=769"
@@ -12305,11 +12074,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1950,
+          "effectiveMonthlyCost": 1950,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/804-lake-drive-se-1/",
-          "effectiveMonthlyCost": 1950
+          "url": "https://www.fulton-group.com/properties/804-lake-drive-se-1/"
         }
       ],
       "summary": {
@@ -12331,7 +12100,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/804-lake-drive-se-1/"
@@ -12416,7 +12185,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=153"
@@ -12477,11 +12246,11 @@
           "baths": 2,
           "sqft": null,
           "baseRent": 2600,
+          "effectiveMonthlyCost": 2600,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/812-lake-drive-2-se/",
-          "effectiveMonthlyCost": 2600
+          "url": "https://www.fulton-group.com/properties/812-lake-drive-2-se/"
         }
       ],
       "summary": {
@@ -12503,7 +12272,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/812-lake-drive-2-se/"
@@ -12588,7 +12357,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=849"
@@ -12673,7 +12442,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=850"
@@ -12736,11 +12505,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1750,
+          "effectiveMonthlyCost": 1750,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/813-lake-drive-1-se-2/",
-          "effectiveMonthlyCost": 1750
+          "url": "https://www.fulton-group.com/properties/813-lake-drive-1-se-2/"
         }
       ],
       "summary": {
@@ -12762,99 +12531,10 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/813-lake-drive-1-se-2/"
-        ]
-      }
-    },
-    {
-      "id": "813-lake-drive-2-se",
-      "name": "813 Lake Drive #2 SE",
-      "propertyType": "flat",
-      "address": "813 Lake Dr SE #2, Grand Rapids, MI 49506",
-      "neighborhood": "East Hills",
-      "coordinates": {
-        "lat": 42.9602,
-        "lng": -85.65225
-      },
-      "websiteUrl": "https://www.fulton-group.com/properties/813-lake-drive-2-se/",
-      "availabilityUrl": "https://www.fulton-group.com/properties/813-lake-drive-2-se/",
-      "phone": null,
-      "managementCompany": "The Fulton Group",
-      "yearBuilt": null,
-      "stories": null,
-      "petPolicy": "Cat or Dog",
-      "parkingSummary": "Off-street parking",
-      "utilitiesIncluded": [
-        "Gas",
-        "Trash",
-        "Lawn Care"
-      ],
-      "fees": {
-        "application": null,
-        "admin": null,
-        "deposit": null,
-        "monthlyParking": null,
-        "monthlyTrash": 0,
-        "monthlyAmenity": null,
-        "monthlyPet": null,
-        "monthlyOther": []
-      },
-      "specials": [],
-      "amenities": {
-        "inUnitLaundry": true,
-        "balcony": null,
-        "gym": null,
-        "pool": null,
-        "ac": true,
-        "dishwasher": null,
-        "evCharging": null,
-        "rooftop": null,
-        "concierge": null,
-        "highlights": [
-          "Renovated 2025 quadplex with central A/C; walk to Cherry St"
-        ]
-      },
-      "units": [
-        {
-          "unitId": "main",
-          "floorPlanName": "1 Bed / 1 Bath flat",
-          "beds": 1,
-          "baths": 1,
-          "sqft": null,
-          "baseRent": 1750,
-          "availableDate": "2027-05-01",
-          "floor": null,
-          "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/813-lake-drive-2-se/",
-          "effectiveMonthlyCost": 1750
-        }
-      ],
-      "summary": {
-        "minRent": 1750,
-        "maxRent": 1750,
-        "minEffectiveCost": 1750,
-        "maxEffectiveCost": 1750,
-        "availableUnitCount": 1,
-        "bedsAvailable": [
-          1
-        ]
-      },
-      "user": {
-        "status": "new",
-        "rating": null,
-        "tourDate": null,
-        "notes": "",
-        "pros": [],
-        "cons": []
-      },
-      "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
-        "confidence": "verified",
-        "sourceUrls": [
-          "https://www.fulton-group.com/properties/813-lake-drive-2-se/"
         ]
       }
     },
@@ -12914,11 +12594,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1750,
+          "effectiveMonthlyCost": 1750,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/813-lake-drive-3-se/",
-          "effectiveMonthlyCost": 1750
+          "url": "https://www.fulton-group.com/properties/813-lake-drive-3-se/"
         }
       ],
       "summary": {
@@ -12940,7 +12620,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/813-lake-drive-3-se/"
@@ -13025,7 +12705,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=306"
@@ -13110,7 +12790,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=307"
@@ -13195,7 +12875,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1029"
@@ -13280,7 +12960,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=199"
@@ -13365,7 +13045,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=777"
@@ -13456,7 +13136,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=862"
@@ -13547,7 +13227,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=864"
@@ -13632,7 +13312,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=1154"
@@ -13723,7 +13403,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=795"
@@ -13784,11 +13464,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1950,
+          "effectiveMonthlyCost": 1950,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/830-fulton-e/",
-          "effectiveMonthlyCost": 1950
+          "url": "https://www.fulton-group.com/properties/830-fulton-e/"
         }
       ],
       "summary": {
@@ -13810,7 +13490,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/830-fulton-e/"
@@ -13871,11 +13551,11 @@
           "baths": 3,
           "sqft": null,
           "baseRent": 2475,
+          "effectiveMonthlyCost": 2475,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/840-michigan-ne/",
-          "effectiveMonthlyCost": 2475
+          "url": "https://www.fulton-group.com/properties/840-michigan-ne/"
         }
       ],
       "summary": {
@@ -13897,7 +13577,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/840-michigan-ne/"
@@ -13958,11 +13638,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1650,
+          "effectiveMonthlyCost": 1650,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/849-lake-drive-2-se/",
-          "effectiveMonthlyCost": 1650
+          "url": "https://www.fulton-group.com/properties/849-lake-drive-2-se/"
         }
       ],
       "summary": {
@@ -13984,7 +13664,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/849-lake-drive-2-se/"
@@ -14076,7 +13756,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/851-watson-1-sw/"
@@ -14161,7 +13841,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=233"
@@ -14222,11 +13902,11 @@
           "baths": 1.5,
           "sqft": null,
           "baseRent": 2150,
+          "effectiveMonthlyCost": 2150,
           "availableDate": "2027-07-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/9-congress-se/",
-          "effectiveMonthlyCost": 2150
+          "url": "https://www.fulton-group.com/properties/9-congress-se/"
         }
       ],
       "summary": {
@@ -14248,7 +13928,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/9-congress-se/"
@@ -14333,7 +14013,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=900"
@@ -14394,11 +14074,11 @@
           "baths": 1,
           "sqft": null,
           "baseRent": 1200,
+          "effectiveMonthlyCost": 1200,
           "availableDate": "2027-06-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://www.fulton-group.com/properties/932-fulton-2-e/",
-          "effectiveMonthlyCost": 1200
+          "url": "https://www.fulton-group.com/properties/932-fulton-2-e/"
         }
       ],
       "summary": {
@@ -14420,7 +14100,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/932-fulton-2-e/"
@@ -14505,7 +14185,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-23T23:30:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=762"
@@ -14564,11 +14244,11 @@
           "baths": 2.5,
           "sqft": 2500,
           "baseRent": 2800,
+          "effectiveMonthlyCost": 2800,
           "availableDate": "2027-05-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=766",
-          "effectiveMonthlyCost": 2800
+          "url": "https://american-realty.com/single-listing/?id=766"
         }
       ],
       "summary": {
@@ -14590,7 +14270,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=766"
@@ -14653,11 +14333,11 @@
           "baths": 1,
           "sqft": 944,
           "baseRent": 1850,
+          "effectiveMonthlyCost": 1850,
           "availableDate": "2027-05-01",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://american-realty.com/single-listing/?id=697",
-          "effectiveMonthlyCost": 1850
+          "url": "https://american-realty.com/single-listing/?id=697"
         }
       ],
       "summary": {
@@ -14679,7 +14359,7 @@
         "cons": []
       },
       "meta": {
-        "lastUpdated": "2026-11-24T00:52:00.000Z",
+        "lastUpdated": "2026-12-02T14:52:00.000Z",
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=697"
