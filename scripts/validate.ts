@@ -1,5 +1,6 @@
 import { DATA_PATHS, readJsonFile } from "../src/lib/io.js";
 import { ApartmentsFileSchema } from "../src/schemas/apartment.js";
+import { HistoricalDataFileSchema } from "../src/schemas/historical.js";
 import { PriceHistoryFileSchema } from "../src/schemas/history.js";
 import { SearchConfigSchema } from "../src/schemas/search-config.js";
 import { SourcesFileSchema } from "../src/schemas/source.js";
@@ -58,6 +59,12 @@ export async function runValidate(): Promise<void> {
   const historyRes = PriceHistoryFileSchema.safeParse(historyRaw);
   if (!historyRes.success) {
     errors.push(`data/history/price-history.json:\n${historyRes.error.toString()}`);
+  }
+
+  const historicalRaw = await readJsonFile<unknown>(DATA_PATHS.historical);
+  const historicalRes = HistoricalDataFileSchema.safeParse(historicalRaw);
+  if (!historicalRes.success) {
+    errors.push(`data/historical.json:\n${historicalRes.error.toString()}`);
   }
 
   if (errors.length > 0) {

@@ -10,6 +10,7 @@ export const DATA_PATHS = {
   sources: path.join(REPO_ROOT, "data", "sources.json"),
   apartments: path.join(REPO_ROOT, "data", "apartments.json"),
   priceHistory: path.join(REPO_ROOT, "data", "history", "price-history.json"),
+  historical: path.join(REPO_ROOT, "data", "historical.json"),
 } as const;
 
 export async function readJsonFile<T>(filePath: string): Promise<T> {

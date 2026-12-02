@@ -6,11 +6,13 @@ import {
   formatMoveInDate,
   formatPropertyType,
   getPrimaryUnit,
+  historicalData,
   loadUserOverrides,
   saveUserOverrides,
   type LocalUserOverride,
   type UserStatus,
 } from "../data/listings.js";
+import { HistoricalExplorer } from "./HistoricalExplorer.js";
 import {
   CalendarIcon,
   ExternalLinkIcon,
@@ -90,6 +92,7 @@ function isEastOfRiver(apt: Apartment): boolean {
 export function ListingsStage() {
   const allListings = apartmentsData.apartments;
 
+  const [datasetTab, setDatasetTab] = useState<"active" | "historical">("active");
   const [query, setQuery] = useState("");
   const [area, setArea] = useState<AreaFilter>("all");
   const [propertyType, setPropertyType] = useState<PropertyFilter>("all");
@@ -269,11 +272,54 @@ export function ListingsStage() {
               and Cherry St / Heritage Hill / East Hills (49503 &amp; 49506).
             </p>
           </div>
-          <div className="window-pill tabular-nums">
-            <CalendarIcon size={15} />
-            <span>APR 15 – JUL 15, 2027</span>
+          <div className="header-right-stack">
+            <div className="dataset-switcher" role="tablist" aria-label="Rental view mode">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={datasetTab === "active"}
+                className={`dataset-switcher__btn ${
+                  datasetTab === "active" ? "dataset-switcher__btn--active" : ""
+                }`}
+                onClick={() => setDatasetTab("active")}
+              >
+                Active 2027
+                <span className="pill-count tabular-nums">
+                  {allListings.length}
+                </span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={datasetTab === "historical"}
+                className={`dataset-switcher__btn ${
+                  datasetTab === "historical"
+                    ? "dataset-switcher__btn--active"
+                    : ""
+                }`}
+                onClick={() => setDatasetTab("historical")}
+              >
+                Historical {historicalData.targetYears.join("/")}
+                <span className="pill-count tabular-nums">
+                  {historicalData.listings.length}
+                </span>
+              </button>
+            </div>
+            <div className="window-pill tabular-nums">
+              <CalendarIcon size={15} />
+              <span>
+                {datasetTab === "active"
+                  ? "APR 15 – JUL 15, 2027"
+                  : `JAN – JUL ${historicalData.targetYears.join(" & ")} (RENTCAST)`}
+              </span>
+            </div>
           </div>
         </div>
+
+        {datasetTab === "historical" ? (
+          <HistoricalExplorer />
+        ) : (
+          <>
 
         {/* Primary Filter Row */}
         <div className="filter-bar" role="region" aria-label="Rental filters">
@@ -649,6 +695,8 @@ export function ListingsStage() {
               );
             })}
           </div>
+        )}
+          </>
         )}
       </section>
 

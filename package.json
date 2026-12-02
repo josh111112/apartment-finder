@@ -12,6 +12,7 @@
     "validate": "tsx scripts/validate.ts",
     "snapshot": "tsx scripts/snapshot.ts",
     "finalize": "tsx scripts/finalize.ts",
+    "fetch:historical": "tsx scripts/fetch-historical.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts"
   },

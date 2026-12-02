@@ -1,13 +1,16 @@
 import apartmentsRaw from "../../../data/apartments.json" with { type: "json" };
+import historicalRaw from "../../../data/historical.json" with { type: "json" };
 import searchConfigRaw from "../../../data/search-config.json" with { type: "json" };
 import type {
   Apartment,
   ApartmentsFile,
+  HistoricalDataFile,
   SearchConfig,
   UserTracking,
 } from "../../types/apartment.js";
 
 export const apartmentsData = apartmentsRaw as ApartmentsFile;
+export const historicalData = historicalRaw as HistoricalDataFile;
 export const searchConfigData = searchConfigRaw as SearchConfig;
 
 export type UserStatus = UserTracking["status"];
