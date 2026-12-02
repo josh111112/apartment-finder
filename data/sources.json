@@ -188,6 +188,15 @@
       "active": true,
       "lastCheckedAt": null,
       "notes": "Filter by Townhomes / Single-Family / Multi-Family in 49504."
+    },
+    {
+      "id": "redfin-rentals-gr",
+      "name": "Redfin Rentals (49504 / 49503 / 49506 Date-Diff)",
+      "websiteUrl": "https://www.redfin.com/zipcode/49504/rentals/filter/property-type=house+condo+townhouse",
+      "availabilityUrl": "https://www.redfin.com/zipcode/49504/rentals/filter/property-type=house+condo+townhouse,move-in-date=7%2F1%2F2027",
+      "active": true,
+      "lastCheckedAt": "2026-12-02T15:15:00.000Z",
+      "notes": "Two-pass move-in date diff trick (move-in-date=7/1/2027 minus move-in-date=4/1/2027) across 49504, 49503, and 49506 — catches independent landlords and newly posted duplexes/flats with zero CAPTCHA."
     }
   ]
 }

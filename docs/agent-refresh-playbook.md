@@ -23,6 +23,10 @@ When the user asks to **refresh** or **scrape/load** listings:
 2. For each active portal (`active: true`) in `data/sources.json`:
    - Check its current available rentals and filter to **Grand Rapids 49504 / Bridge Street / West of the River** (within `searchRadiusMiles` of `center`).
    - **Skip** large apartment complexes; keep only `duplex`, `townhome`, `house`, `flat`, or `condo` listings.
+   - **Redfin Two-Pass Date-Diff Trick:** Because Redfin's `move-in-date` filter is cumulative ("available on or before date"), sweep each target ZIP (`49504`, `49503`, `49506`) twice:
+     1. Baseline Pass A: `https://www.redfin.com/zipcode/<ZIP>/rentals/filter/property-type=house+condo+townhouse,move-in-date=4%2F1%2F2027`
+     2. Target Pass B: `https://www.redfin.com/zipcode/<ZIP>/rentals/filter/property-type=house+condo+townhouse,move-in-date=7%2F1%2F2027`
+     3. Keep `Set B - Set A` (listings opening specifically between April 1 and July 1, 2027), then deduplicate against existing PM listings.
    - Deduplicate across portals by normalized street address + unit number (e.g., if the same duplex appears on both American Realty and Zillow, merge into a single record and prefer the property manager's direct listing details).
    - Extract:
      - `id` (kebab-case address slug, e.g., `412-turner-ave-nw-unit-2`), `name` (e.g., `"412 Turner Ave NW #2"`), `propertyType`, `address`, `neighborhood`, accurate `coordinates` (`lat`, `lng`), `websiteUrl` (direct listing URL), `managementCompany`.

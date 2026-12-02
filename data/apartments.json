@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:51:51.904Z",
+  "generatedAt": "2026-12-02T15:16:56.555Z",
   "apartments": [
     {
       "id": "101-fuller-ave-se",
@@ -1914,6 +1914,92 @@
       }
     },
     {
+      "id": "107-lexington-ave-sw-unit-1",
+      "name": "107 Lexington Ave SW #1",
+      "propertyType": "flat",
+      "address": "107 Lexington Ave SW Unit 1, Grand Rapids, MI 49504",
+      "neighborhood": "SWAN / Westside",
+      "coordinates": {
+        "lat": 42.9617,
+        "lng": -85.6815
+      },
+      "websiteUrl": "https://www.redfin.com/MI/Grand-Rapids/107-Lexington-Ave-SW-49504/unit-1/home/193661068",
+      "availabilityUrl": "https://www.redfin.com/MI/Grand-Rapids/107-Lexington-Ave-SW-49504/unit-1/home/193661068",
+      "phone": "(616) 257-3997",
+      "managementCompany": "Access Property Management Group",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": null,
+      "parkingSummary": null,
+      "utilitiesIncluded": [],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": null,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": []
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": null,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": null,
+        "dishwasher": null,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "1BR / 1BA flat near GVSU Pew Campus & Fulton St W",
+          "Newly listed via Redfin Apr–Jul date diff"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "1 Bed / 1 Bath flat",
+          "beds": 1,
+          "baths": 1,
+          "sqft": 650,
+          "baseRent": 1150,
+          "availableDate": "Apr–Jul 2027",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://www.redfin.com/MI/Grand-Rapids/107-Lexington-Ave-SW-49504/unit-1/home/193661068",
+          "effectiveMonthlyCost": 1150
+        }
+      ],
+      "summary": {
+        "minRent": 1150,
+        "maxRent": 1150,
+        "minEffectiveCost": 1150,
+        "maxEffectiveCost": 1150,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          1
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T15:18:00.000Z",
+        "confidence": "estimated",
+        "sourceUrls": [
+          "https://www.redfin.com/MI/Grand-Rapids/107-Lexington-Ave-SW-49504/unit-1/home/193661068"
+        ]
+      }
+    },
+    {
       "id": "1105-dayton-st-sw",
       "name": "1105 Dayton St SW",
       "propertyType": "house",
@@ -2829,11 +2915,11 @@
           "baths": 2,
           "sqft": 1305,
           "baseRent": 2495,
+          "effectiveMonthlyCost": 2520,
           "availableDate": "2027-07-14",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://showmojo.com/l/af2f185087/1201-bridge-st-nw-grand-rapids-mi-49504?g=1&sd=true",
-          "effectiveMonthlyCost": 2520
+          "url": "https://showmojo.com/l/af2f185087/1201-bridge-st-nw-grand-rapids-mi-49504?g=1&sd=true"
         }
       ],
       "summary": {
@@ -4397,11 +4483,11 @@
           "baths": 2,
           "sqft": 1540,
           "baseRent": 2495,
+          "effectiveMonthlyCost": 2520,
           "availableDate": "2027-07-06",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://showmojo.com/l/c7fcaa10e1/18-gold-ave-sw-grand-rapids-mi-49504?g=1&sd=true",
-          "effectiveMonthlyCost": 2520
+          "url": "https://showmojo.com/l/c7fcaa10e1/18-gold-ave-sw-grand-rapids-mi-49504?g=1&sd=true"
         }
       ],
       "summary": {
@@ -7355,6 +7441,92 @@
       }
     },
     {
+      "id": "309-seward-ave-nw-unit-2",
+      "name": "309 Seward Ave NW #2",
+      "propertyType": "duplex",
+      "address": "309 Seward Ave NW Unit 2, Grand Rapids, MI 49504",
+      "neighborhood": "Downtown West",
+      "coordinates": {
+        "lat": 42.9678,
+        "lng": -85.6798
+      },
+      "websiteUrl": "https://www.redfin.com/MI/Grand-Rapids/309-Seward-Ave-NW-49504/unit-2/home/197555802",
+      "availabilityUrl": "https://www.redfin.com/MI/Grand-Rapids/309-Seward-Ave-NW-49504/unit-2/home/197555802",
+      "phone": "(616) 300-2452",
+      "managementCompany": "Redfin Listing",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "No pets allowed",
+      "parkingSummary": "Off-street parking",
+      "utilitiesIncluded": [],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": null,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": []
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": null,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": null,
+        "dishwasher": null,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "Steps from Bridge Street & Downtown GR with off-street parking",
+          "Found via Redfin Apr–Jul date diff"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "2 Bed / 1 Bath duplex",
+          "beds": 2,
+          "baths": 1,
+          "sqft": 850,
+          "baseRent": 1295,
+          "availableDate": "Apr–Jul 2027",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://www.redfin.com/MI/Grand-Rapids/309-Seward-Ave-NW-49504/unit-2/home/197555802",
+          "effectiveMonthlyCost": 1295
+        }
+      ],
+      "summary": {
+        "minRent": 1295,
+        "maxRent": 1295,
+        "minEffectiveCost": 1295,
+        "maxEffectiveCost": 1295,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          2
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T15:18:00.000Z",
+        "confidence": "estimated",
+        "sourceUrls": [
+          "https://www.redfin.com/MI/Grand-Rapids/309-Seward-Ave-NW-49504/unit-2/home/197555802"
+        ]
+      }
+    },
+    {
       "id": "313-marion-ave-sw",
       "name": "313 Marion Ave SW",
       "propertyType": "house",
@@ -9072,6 +9244,94 @@
       }
     },
     {
+      "id": "417-6th-st-nw",
+      "name": "417 6th St NW",
+      "propertyType": "duplex",
+      "address": "417 6th St NW, Grand Rapids, MI 49504",
+      "neighborhood": "West Grand",
+      "coordinates": {
+        "lat": 42.9765,
+        "lng": -85.6762
+      },
+      "websiteUrl": "https://www.redfin.com/MI/Grand-Rapids/417-6th-St-NW-49504/home/188745594",
+      "availabilityUrl": "https://www.redfin.com/MI/Grand-Rapids/417-6th-St-NW-49504/home/188745594",
+      "phone": "(616) 320-1442",
+      "managementCompany": "Redfin Listing",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "Dogs allowed, Cats allowed",
+      "parkingSummary": "Outdoor parking",
+      "utilitiesIncluded": [
+        "Heat"
+      ],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": 400,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": []
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": true,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": null,
+        "dishwasher": null,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "Renovated duplex with in-unit laundry & heat included (furnished/mid-term option)",
+          "Found via Redfin Apr–Jul date diff"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "2 Bed / 1 Bath duplex",
+          "beds": 2,
+          "baths": 1,
+          "sqft": 650,
+          "baseRent": 2697,
+          "availableDate": "Apr–Jul 2027",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://www.redfin.com/MI/Grand-Rapids/417-6th-St-NW-49504/home/188745594",
+          "effectiveMonthlyCost": 2697
+        }
+      ],
+      "summary": {
+        "minRent": 2697,
+        "maxRent": 2697,
+        "minEffectiveCost": 2697,
+        "maxEffectiveCost": 2697,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          2
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T15:18:00.000Z",
+        "confidence": "estimated",
+        "sourceUrls": [
+          "https://www.redfin.com/MI/Grand-Rapids/417-6th-St-NW-49504/home/188745594"
+        ]
+      }
+    },
+    {
       "id": "43-mayfield-ne",
       "name": "43 Mayfield NE",
       "propertyType": "house",
@@ -10781,11 +11041,11 @@
           "baths": 2,
           "sqft": 1738,
           "baseRent": 2795,
+          "effectiveMonthlyCost": 2820,
           "availableDate": "2027-07-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://showmojo.com/l/f9e4b220cf/614-lake-michigan-dr-nw-grand-rapids-mi-49504?g=1&sd=true",
-          "effectiveMonthlyCost": 2820
+          "url": "https://showmojo.com/l/f9e4b220cf/614-lake-michigan-dr-nw-grand-rapids-mi-49504?g=1&sd=true"
         }
       ],
       "summary": {
@@ -11902,11 +12162,11 @@
           "baths": 2,
           "sqft": 1320,
           "baseRent": 2395,
+          "effectiveMonthlyCost": 2420,
           "availableDate": "2027-07-15",
           "floor": null,
           "leaseTermMonths": 12,
-          "url": "https://showmojo.com/l/8ee4162068/749-chatham-st-nw-grand-rapids-mi-49504?g=1&sd=true",
-          "effectiveMonthlyCost": 2420
+          "url": "https://showmojo.com/l/8ee4162068/749-chatham-st-nw-grand-rapids-mi-49504?g=1&sd=true"
         }
       ],
       "summary": {
@@ -12628,6 +12888,94 @@
       }
     },
     {
+      "id": "814-veto-st-nw",
+      "name": "814 Veto St NW",
+      "propertyType": "duplex",
+      "address": "814 Veto St NW, Grand Rapids, MI 49504",
+      "neighborhood": "SWAN / Westside",
+      "coordinates": {
+        "lat": 42.9645,
+        "lng": -85.684
+      },
+      "websiteUrl": "https://www.redfin.com/MI/Grand-Rapids/814-Veto-St-NW-49504/home/198065730",
+      "availabilityUrl": "https://www.redfin.com/MI/Grand-Rapids/814-Veto-St-NW-49504/home/198065730",
+      "phone": "(616) 965-2300",
+      "managementCompany": "United Properties of West Michigan (via Redfin)",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "Dogs allowed, Cats allowed",
+      "parkingSummary": null,
+      "utilitiesIncluded": [
+        "Snow Removal"
+      ],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": null,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": []
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": null,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": false,
+        "dishwasher": true,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "Hardwood flooring & stainless steel appliances (Walk Score 8.7/10)",
+          "No central air; found via Redfin Apr–Jul date diff"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "2 Bed / 1 Bath duplex",
+          "beds": 2,
+          "baths": 1,
+          "sqft": null,
+          "baseRent": 1295,
+          "availableDate": "Apr–Jul 2027",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://www.redfin.com/MI/Grand-Rapids/814-Veto-St-NW-49504/home/198065730",
+          "effectiveMonthlyCost": 1295
+        }
+      ],
+      "summary": {
+        "minRent": 1295,
+        "maxRent": 1295,
+        "minEffectiveCost": 1295,
+        "maxEffectiveCost": 1295,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          2
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T15:18:00.000Z",
+        "confidence": "estimated",
+        "sourceUrls": [
+          "https://www.redfin.com/MI/Grand-Rapids/814-Veto-St-NW-49504/home/198065730"
+        ]
+      }
+    },
+    {
       "id": "816-sibley-st-nw-1",
       "name": "816 Sibley St NW #1",
       "propertyType": "duplex",
@@ -12794,6 +13142,92 @@
         "confidence": "verified",
         "sourceUrls": [
           "https://american-realty.com/single-listing/?id=307"
+        ]
+      }
+    },
+    {
+      "id": "819-mcreynolds-ave-nw",
+      "name": "819 McReynolds Ave NW",
+      "propertyType": "duplex",
+      "address": "819 McReynolds Ave NW, Grand Rapids, MI 49504",
+      "neighborhood": "West Grand",
+      "coordinates": {
+        "lat": 42.9781,
+        "lng": -85.6848
+      },
+      "websiteUrl": "https://www.redfin.com/MI/Grand-Rapids/819-McReynolds-Ave-NW-49504/home/106130994",
+      "availabilityUrl": "https://www.redfin.com/MI/Grand-Rapids/819-McReynolds-Ave-NW-49504/home/106130994",
+      "phone": "(616) 800-7730",
+      "managementCompany": "Redfin Listing",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "Dogs allowed, Cats allowed",
+      "parkingSummary": "Off-street parking",
+      "utilitiesIncluded": [],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": 1245,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": []
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": true,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": null,
+        "dishwasher": null,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "In-unit laundry, private yard & off-street parking",
+          "West Grand duplex; found via Redfin Apr–Jul date diff"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "2 Bed / 1 Bath duplex",
+          "beds": 2,
+          "baths": 1,
+          "sqft": 806,
+          "baseRent": 1245,
+          "availableDate": "Apr–Jul 2027",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://www.redfin.com/MI/Grand-Rapids/819-McReynolds-Ave-NW-49504/home/106130994",
+          "effectiveMonthlyCost": 1245
+        }
+      ],
+      "summary": {
+        "minRent": 1245,
+        "maxRent": 1245,
+        "minEffectiveCost": 1245,
+        "maxEffectiveCost": 1245,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          2
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T15:18:00.000Z",
+        "confidence": "estimated",
+        "sourceUrls": [
+          "https://www.redfin.com/MI/Grand-Rapids/819-McReynolds-Ave-NW-49504/home/106130994"
         ]
       }
     },
@@ -13498,6 +13932,95 @@
       }
     },
     {
+      "id": "837-bridge-st-nw",
+      "name": "837 Bridge St NW",
+      "propertyType": "flat",
+      "address": "837 Bridge St NW, Grand Rapids, MI 49504",
+      "neighborhood": "Westside / Bridge St",
+      "coordinates": {
+        "lat": 42.9699,
+        "lng": -85.6844
+      },
+      "websiteUrl": "https://www.redfin.com/MI/Grand-Rapids/837-Bridge-St-NW-49504/home/200048143",
+      "availabilityUrl": "https://www.redfin.com/MI/Grand-Rapids/837-Bridge-St-NW-49504/home/200048143",
+      "phone": "(616) 965-2300",
+      "managementCompany": "United Properties of West Michigan (via Redfin)",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "Dogs allowed, Cats allowed",
+      "parkingSummary": null,
+      "utilitiesIncluded": [
+        "Snow Removal"
+      ],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": null,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": []
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": false,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": null,
+        "dishwasher": true,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "Right on Bridge Street NW (Walk Score 8.7/10)",
+          "Stainless steel appliances & dishwasher",
+          "Shared laundry facility; found via Redfin Apr–Jul date diff"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "2 Bed / 1 Bath flat",
+          "beds": 2,
+          "baths": 1,
+          "sqft": 783,
+          "baseRent": 1395,
+          "availableDate": "Apr–Jul 2027",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://www.redfin.com/MI/Grand-Rapids/837-Bridge-St-NW-49504/home/200048143",
+          "effectiveMonthlyCost": 1395
+        }
+      ],
+      "summary": {
+        "minRent": 1395,
+        "maxRent": 1395,
+        "minEffectiveCost": 1395,
+        "maxEffectiveCost": 1395,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          2
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T15:18:00.000Z",
+        "confidence": "estimated",
+        "sourceUrls": [
+          "https://www.redfin.com/MI/Grand-Rapids/837-Bridge-St-NW-49504/home/200048143"
+        ]
+      }
+    },
+    {
       "id": "840-michigan-ne",
       "name": "840 Michigan NE",
       "propertyType": "house",
@@ -13668,6 +14191,92 @@
         "confidence": "verified",
         "sourceUrls": [
           "https://www.fulton-group.com/properties/849-lake-drive-2-se/"
+        ]
+      }
+    },
+    {
+      "id": "851-fulton-st-w-unit-w",
+      "name": "851 Fulton St W Unit W",
+      "propertyType": "townhome",
+      "address": "851 Fulton St W Unit W, Grand Rapids, MI 49504",
+      "neighborhood": "SWAN / Westside",
+      "coordinates": {
+        "lat": 42.9633,
+        "lng": -85.6847
+      },
+      "websiteUrl": "https://www.redfin.com/MI/Grand-Rapids/851-Fulton-St-W-49504/unit-W/home/200958356",
+      "availabilityUrl": "https://www.redfin.com/MI/Grand-Rapids/851-Fulton-St-W-49504/unit-W/home/200958356",
+      "phone": null,
+      "managementCompany": "Redfin Listing",
+      "yearBuilt": null,
+      "stories": null,
+      "petPolicy": "Dogs allowed, Cats allowed",
+      "parkingSummary": "Outdoor parking",
+      "utilitiesIncluded": [],
+      "fees": {
+        "application": null,
+        "admin": null,
+        "deposit": null,
+        "monthlyParking": null,
+        "monthlyTrash": null,
+        "monthlyAmenity": null,
+        "monthlyPet": null,
+        "monthlyOther": []
+      },
+      "specials": [],
+      "amenities": {
+        "inUnitLaundry": true,
+        "balcony": null,
+        "gym": null,
+        "pool": null,
+        "ac": null,
+        "dishwasher": true,
+        "evCharging": null,
+        "rooftop": null,
+        "concierge": null,
+        "highlights": [
+          "2BR / 2 full-bath townhome with vaulted ceilings & in-unit laundry",
+          "Controlled access & outdoor parking; found via Redfin Apr–Jul date diff"
+        ]
+      },
+      "units": [
+        {
+          "unitId": "main",
+          "floorPlanName": "2 Bed / 2 Bath townhome",
+          "beds": 2,
+          "baths": 2,
+          "sqft": 1113,
+          "baseRent": 2350,
+          "availableDate": "Apr–Jul 2027",
+          "floor": null,
+          "leaseTermMonths": 12,
+          "url": "https://www.redfin.com/MI/Grand-Rapids/851-Fulton-St-W-49504/unit-W/home/200958356",
+          "effectiveMonthlyCost": 2350
+        }
+      ],
+      "summary": {
+        "minRent": 2350,
+        "maxRent": 2350,
+        "minEffectiveCost": 2350,
+        "maxEffectiveCost": 2350,
+        "availableUnitCount": 1,
+        "bedsAvailable": [
+          2
+        ]
+      },
+      "user": {
+        "status": "new",
+        "rating": null,
+        "tourDate": null,
+        "notes": "",
+        "pros": [],
+        "cons": []
+      },
+      "meta": {
+        "lastUpdated": "2026-12-02T15:18:00.000Z",
+        "confidence": "estimated",
+        "sourceUrls": [
+          "https://www.redfin.com/MI/Grand-Rapids/851-Fulton-St-W-49504/unit-W/home/200958356"
         ]
       }
     },
